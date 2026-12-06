@@ -1,0 +1,14 @@
+{
+  "name": "zombie-room-server",
+  "version": "1.0.0",
+  "description": "Tiny WebSocket room/relay server for the Godot zombie shooter",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node smoke-test.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
